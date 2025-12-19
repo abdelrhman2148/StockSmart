@@ -1,0 +1,7 @@
+{
+  "name": "StockSmart Retail Tracker",
+  "description": "A professional inventory and order management system designed for small retailers to prevent stockouts and optimize reordering using AI-driven insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
